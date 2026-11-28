@@ -245,3 +245,7 @@ python3 az104/build.py
 ## Disclaimer
 
 These guides are independent study aids. They are not affiliated with or endorsed by CompTIA, Microsoft or Cisco. CompTIA, A+, Network+, Security+ and CySA+ are trademarks of CompTIA, Inc. Microsoft, Azure, AZ-900 and AZ-104 are trademarks of the Microsoft group of companies. Cisco, Cisco IOS and CCNA are trademarks of Cisco Systems, Inc.
+
+## License
+
+Licensed under [CC BY-NC 4.0](LICENSE). You can share and adapt these guides for non-commercial use, as long as you give credit and link back to this repository. Commercial use, including selling the guides or charging for access to them, is not permitted without permission.
